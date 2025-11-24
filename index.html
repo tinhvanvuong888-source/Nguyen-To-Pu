@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nguyên tố Pu – Plutoni</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; background: linear-gradient(to bottom right, #f0f0ff, #f7f9ff); margin:0; padding:20px; color:#333; }
+        .container { background:#fff; max-width:900px; margin:auto; padding:30px; border-radius:15px; box-shadow:0 8px 20px rgba(0,0,0,0.15); animation:fadeIn 1s ease; margin-bottom:50px; }
+        @keyframes fadeIn { from {opacity:0; transform:translateY(20px);} to {opacity:1; transform:translateY(0);} }
+        h1 { text-align:center; color:#2457f5; font-size:32px; margin-bottom:10px; }
+        .symbol-box { font-size:60px; font-weight:600; text-align:center; width:120px; margin:20px auto; padding:20px; border-radius:15px; background:#2457f5; color:white; box-shadow:0 5px 15px rgba(36,87,245,0.4); }
+        table { width:100%; border-collapse:collapse; margin-top:25px; }
+        th, td { padding:12px 15px; border-bottom:1px solid #ddd; }
+        th { width:30%; background:#f0f4ff; font-weight:600; color:#2457f5; }
+        tr:hover { background:#f7faff; }
+        .btn-box { text-align:center; margin-top:25px; }
+        button { padding:10px 18px; margin:8px; border:none; border-radius:8px; background:#2457f5; color:white; cursor:pointer; font-size:14px; transition:0.3s; }
+        button:hover { background:#1a3fb5; transform:scale(1.05); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Nguyên tố Pu – Plutoni</h1>
+    <div class="symbol-box">Pu</div>
+
+    <table>
+        <tr><th>Tên tiếng Việt</th><td>Plutoni</td></tr>
+        <tr><th>Tên tiếng Anh</th><td>Plutonium</td></tr>
+        <tr><th>Phiên âm</th><td>/pluːˈtoʊniəm/</td></tr>
+        <tr><th>Số thứ tự ô</th><td>94</td></tr>
+        <tr><th>Nguyên tử khối</th><td>244 u</td></tr>
+        <tr><th>Độ âm điện</th><td>1.28</td></tr>
+        <tr><th>Nhóm</th><td>Họ Actinide</td></tr>
+        <tr><th>Chu kì</th><td>7</td></tr>
+        <tr>
+            <th>Cấu hình electron</th>
+            <td>
+1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁶ 5s² 4d¹⁰ 5p⁶ 6s² 4f¹⁴ 5d¹⁰ 6p⁶ 7s² 5f⁶
+            </td>
+        </tr>
+        <tr><th>Số oxi hóa</th><td>+3, +4, +5, +6</td></tr>
+        <tr>
+            <th>Tính chất vật lý</th>
+            <td>
+• Kim loại bạc xám.<br>
+• Nóng chảy 640°C, sôi 3228°C.<br>
+• Dẻo, dễ bị oxi hóa.
+            </td>
+        </tr>
+        <tr>
+            <th>Tính chất hóa học</th>
+            <td>
+• Tác dụng với oxi → PuO₂, Pu₂O₃.<br>
+• Tác dụng với axit tạo muối Pu³⁺ hoặc Pu⁴⁺.
+            </td>
+        </tr>
+        <tr>
+            <th>Ứng dụng</th>
+            <td>
+• Nhiên liệu hạt nhân.<br>
+• Vũ khí hạt nhân.<br>
+• Nghiên cứu phóng xạ.
+            </td>
+        </tr>
+        <tr>
+            <th>Phương trình phản ứng</th>
+            <td>
+Pu + O₂ → PuO₂<br>
+Pu + 6HCl → 2PuCl₃ + 3H₂↑
+            </td>
+        </tr>
+    </table>
+
+    <div class="btn-box">
+        <button onclick="speak('Plutonium', 'en-GB')">Phát âm Anh – Anh</button>
+        <button onclick="speak('Plutonium', 'en-US')">Phát âm Anh – Mỹ</button>
+        <button onclick="speak('Plutoni', 'vi-VN')">Phát âm Tiếng Việt</button>
+    </div>
+</div>
+
+<script>
+function speak(text, lang) {
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = lang;
+    speechSynthesis.speak(u);
+}
+</script>
+
+</body>
+</html>
